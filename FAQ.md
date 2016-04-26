@@ -5,7 +5,7 @@ The website is automatically generated using content from the `_posts` directory
 
 ## I have questions about jekyll
 
-Sure, RTFM first (https://jekyllrb.com), also try http://stackoverflow.com/questions/tagged/jekyll and https://pages.github.com/
+Sure, RTFM first (https://jekyllrb.com), also try https://jekyllrb.com/help/
 
 
 ## What is the use of each directory ?
@@ -27,3 +27,7 @@ A post in the context of [jekyll](https://jekyllrb.com/) is a blog post. For our
 ## What is markdown ?
 
 Its explained well in [wikipedia](https://en.wikipedia.org/wiki/Markdown#Example)
+
+## Do I have to use markdown ?
+
+You don't have to, you can use any language 
