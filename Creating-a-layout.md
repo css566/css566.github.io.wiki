@@ -19,4 +19,9 @@
 </html>
 ```
 
-- Notice the special markup enclosed in `{{ }}` defines dynamic information that is generated for each page.
+- Notice the special markup enclosed in `{{ }}` which embeds a dynamic variable into the generated page. 
+- For example `{{ site.title }}` embeds the title given by the author of the page in [front matter](https://jekyllrb.com/docs/frontmatter/)
+
+- `{{ content }}` is the most important part of this template. It embeds the content written in markdown, html or any other markup language into the template to generate the final web page.
+
+- Read more about the various variable available for use at https://jekyllrb.com/docs/variables/
