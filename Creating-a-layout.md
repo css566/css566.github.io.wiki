@@ -18,3 +18,5 @@
 </body>
 </html>
 ```
+
+5. Notice the special markup enclosed in `{{ }}` defines dynamic information that is generated for each page.
