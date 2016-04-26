@@ -2,6 +2,12 @@
 
 The website is automatically generated using content from the `_posts` directory and layouts from the `_layouts` directory and rendering it using the [liquid](https://github.com/Shopify/liquid/wiki) template engine. This complete system is called [Jekyll](https://jekyllrb.com/)
 
+
+## I have questions about jekyll
+
+Sure, RTFM first (https://jekyllrb.com), also try http://stackoverflow.com/questions/tagged/jekyll and https://pages.github.com/
+
+
 ## What is the use of each directory ?
 
 Read about it [here](https://jekyllrb.com/docs/structure/)
