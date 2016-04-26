@@ -1,3 +1,8 @@
+## How is the website built ?
+
+The website is automatically generated using content from the `_posts` directory and layouts from the `_layouts` directory and rendering it using the [liquid](https://github.com/Shopify/liquid/wiki) template engine. This complete system is called [Jekyll](https://jekyllrb.com/)
+
+
 ## What is a template ?
 
 A template in our context is similar to a template in [word processing](https://en.wikipedia.org/wiki/Template_(word_processing))
