@@ -8,4 +8,4 @@ A layout is a special kind of template which can be used by other people when cr
 
 ## What is a post ?
 
-A post in the context of [jekyll](https://jekyllrb.com/) is a blog post. For our purposes a post can be considered a Unit.
+A post in the context of [jekyll](https://jekyllrb.com/) is a blog post. For our purposes a post can be considered a unit.
