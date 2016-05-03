@@ -1,5 +1,3 @@
-# Visual Maps
-
 ## Overview
 There are currently 3 types of visual map:
    * Map of Theories
