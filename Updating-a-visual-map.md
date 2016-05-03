@@ -19,3 +19,4 @@ In order to add an item on a particular map, you need to add an entry on the par
 
 ## Note
 Feel free to update any coordinate as these can be subjective. Also the axis can be expanded if needed (would just need to modify the range when clicking on the axis)
+
