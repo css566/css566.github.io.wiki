@@ -16,3 +16,6 @@ In order to add an item on a particular map, you need to add an entry on the par
 2. Add an entry in the table with appropriate coordinate (to understand which coordinates to use, please refer to the Stacey Matrix concepts)
 
 3. Refresh the website page and the maps should be automatically updated as entries are added on the tables (this might take few minutes)
+
+## Note
+Feel free to update any coordinate as these can be subjective. Also the axis can be expanded if needed (would just need to modify the range when clicking on the axis)
