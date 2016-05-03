@@ -13,7 +13,6 @@ In order to add an item on a particular map, you need to add an entry on the par
 
 1. Select the appropriate spreadsheet (Theories, Principles or Practices)
 
-2. Add an entry in the table with appropriate coordinate.
-note: to understand what coordinate to use for each concept, please refer to the Stacey Matrix concepts.
+2. Add an entry in the table with appropriate coordinate (to understand which coordinates to use, please refer to the Stacey Matrix concepts)
 
 3. The maps will be automatically updated as entries are added on the tables.
